@@ -277,6 +277,7 @@ public class GameManager : MonoBehaviour
             else
             {
                 schwarz2.SetActive(false);
+                
             }
         }
 
